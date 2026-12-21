@@ -32,6 +32,25 @@ spec:
                 secretKeyRef:
                   name: vaultwarden-secret
                   key: ADMIN_TOKEN
+            # Set PUSH_ENABLED to "true" only alongside both installation credentials.
+            - name: PUSH_ENABLED
+              valueFrom:
+                secretKeyRef:
+                  name: vaultwarden-secret
+                  key: PUSH_ENABLED
+                  optional: true
+            - name: PUSH_INSTALLATION_ID
+              valueFrom:
+                secretKeyRef:
+                  name: vaultwarden-secret
+                  key: PUSH_INSTALLATION_ID
+                  optional: true
+            - name: PUSH_INSTALLATION_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: vaultwarden-secret
+                  key: PUSH_INSTALLATION_KEY
+                  optional: true
           ports:
             - containerPort: 80
           volumeMounts:
