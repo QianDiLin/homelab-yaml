@@ -7,3 +7,6 @@ resources:
   - helmrelease.yaml
   - blackbox-helmrelease.yaml
   - app-uptime-probes.yaml
+  - grafana-certificate.yaml
+  - grafana-ingress.yaml
+
