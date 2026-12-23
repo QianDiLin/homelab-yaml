@@ -9,4 +9,4 @@ resources:
   - app-uptime-probes.yaml
   - grafana-certificate.yaml
   - grafana-ingress.yaml
-
+  - node-exporter-namespace.yaml
